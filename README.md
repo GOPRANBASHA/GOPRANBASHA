@@ -48,10 +48,10 @@ I design and build complete business systems end to end — backend, web, mobile
 
 <div align="center">
 
-<img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=GOPRANBASHA2024&show_icons=true&count_private=true&include_all_commits=true&theme=github_dark&hide_border=true&locale=ar" />
-<img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GOPRANBASHA2024&layout=compact&theme=github_dark&hide_border=true" />
+<img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=GOPRANBASHA&show_icons=true&count_private=true&include_all_commits=true&theme=github_dark&hide_border=true&locale=ar" />
+<img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GOPRANBASHA&layout=compact&theme=github_dark&hide_border=true" />
 
-<img alt="Streak" src="https://streak-stats.demolab.com/?user=GOPRANBASHA2024&theme=github-dark&hide_border=true" />
+<img alt="Streak" src="https://streak-stats.demolab.com/?user=GOPRANBASHA&theme=github-dark&hide_border=true" />
 
 </div>
 
